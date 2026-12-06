@@ -29,8 +29,8 @@ const Contact = () => {
     {
       icon: FaEnvelope,
       title: t('info.email'),
-      value: 'jovan.ivezic@atonize.com',
-      link: 'mailto:jovan.ivezic@atonize.com',
+      value: 'hello@atonize.com',
+      link: 'mailto:hello@atonize.com',
     },
     {
       icon: FaMapMarkerAlt,
@@ -44,13 +44,13 @@ const Contact = () => {
     {
       icon: FaLinkedin,
       name: 'LinkedIn',
-      url: 'https://www.linkedin.com/in/jovanivezic/',
+      url: 'https://www.linkedin.com/company/atonize',
       color: 'hover:text-blue-600',
     },
     {
       icon: FaEnvelope,
       name: 'Email',
-      url: 'mailto:jovan.ivezic@atonize.com',
+      url: 'mailto:hello@atonize.com',
       color: 'hover:text-primary',
     },
   ];

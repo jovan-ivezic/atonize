@@ -46,7 +46,7 @@ const Footer = () => {
               Atonizer
             </a>
             <a
-              href="https://www.linkedin.com/in/jovanivezic/"
+              href="https://www.linkedin.com/company/atonize"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-white transition-colors"
@@ -59,10 +59,10 @@ const Footer = () => {
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-on-tertiary-container/80">
           <p>© {currentYear} {t('rights')}</p>
           <a
-            href="mailto:jovan.ivezic@atonize.com"
+            href="mailto:hello@atonize.com"
             className="hover:text-white transition-colors"
           >
-            jovan.ivezic@atonize.com
+            hello@atonize.com
           </a>
         </div>
       </div>

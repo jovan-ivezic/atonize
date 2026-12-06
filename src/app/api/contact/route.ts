@@ -22,8 +22,8 @@ export async function POST(req: Request) {
 
     // Send email using Resend
     const data = await resend.emails.send({
-      from: 'Atonize <jovan.ivezic@atonize.com>',
-      to: 'jovanivezic@gmail.com', // Replace with verified recipient or owner's email
+      from: 'Atonize <hello@atonize.com>',
+      to: 'hello@atonize.com',
       replyTo: email,
       subject: `New Project Inquiry from ${name}`,
       text: `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`,
